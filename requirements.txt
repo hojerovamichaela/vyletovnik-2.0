@@ -1,0 +1,4 @@
+openai-agents
+openpyxl
+python-dotenv
+requests
